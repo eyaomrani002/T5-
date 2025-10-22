@@ -1,0 +1,36 @@
+## .NET ##
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+**/packages/
+*.nupkg
+.nuget/
+
+# VS
+.vs/
+*.vscode/
+
+# Database
+*.mdf
+*.ldf
+App_Data/
+
+# OS
+Thumbs.db
+.DS_Store

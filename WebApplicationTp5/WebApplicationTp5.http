@@ -1,0 +1,6 @@
+@WebApplicationTp5_HostAddress = http://localhost:5021
+
+GET {{WebApplicationTp5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
